@@ -1,4 +1,3 @@
-# Improving Catalyst SD-WAN Experience
 Cisco Catalyst SD-WAN and its vManage graphical user interface provide a great deal of simplification in deploying and managing WAN fabrics. 
 
 However, during different phases of a project (e.g. POC, migration, operations), a number of tasks are just better fit to the command-line, or as programability platform adapters (Ansible collections, Terraform providers, Python libraries). Those interfaces provide levels of flexibility and composability that would be extremely difficult to match with a GUI environment.
