@@ -39,18 +39,18 @@ Through first hand experience during SD-WAN deployment projects and POCs, and in
 
 # Roadmap
 
-### Current release 1.23.1 (March 2024)
-* Easy Installer for Mac and Windows platforms
-* Support conversion of encrypted config values across vManages
-* vManage 20.11 support
-### Release 1.24 (June 2024)
+### Current Release 1.24 (June 2024)
 * vManage 20.12 and 20.13 support
 * CSDL Certification (CSDL ID 244180)
-### Release 1.25 (August 2024)
+### Release 1.25 (September 2024)
 * vManage 20.14 support
-* API explorer
 * Rendering of device attach values via yaml config file
+### Release 1.26 (November 2024)
+* vManage 20.15 support
 * Read-the-docs documentation
+* Mac/Windows signed installers
+### Release 1.27 (January 2025)
+* API explorer
 
 # Getting Support
 
