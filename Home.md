@@ -42,15 +42,14 @@ Through first hand experience during SD-WAN deployment projects and POCs, and in
 ### Current Release 1.24 (June 2024)
 * vManage 20.12 and 20.13 support
 * CSDL Certification (CSDL ID 244180)
-### Release 1.25 (September 2024)
+### Release 1.25 (February 2025)
 * vManage 20.14 support
-* Rendering of device attach values via yaml config file
-### Release 1.26 (November 2024)
+* Enhancements to show-template references task
+### Release 1.26 (May 2025)
 * vManage 20.15 support
-* Read-the-docs documentation
-* Mac/Windows signed installers
-### Release 1.27 (January 2025)
-* API explorer
+* Policy-object merge feature
+### Release 1.27 (July 2025)
+* vManage 20.16 support
 
 # Getting Support
 
