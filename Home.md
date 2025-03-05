@@ -39,10 +39,7 @@ Through first hand experience during SD-WAN deployment projects and POCs, and in
 
 # Roadmap
 
-### Current Release 1.24 (June 2024)
-* vManage 20.12 and 20.13 support
-* CSDL Certification (CSDL ID 244180)
-### Release 1.25 (February 2025)
+### Current Release 1.25 (March 2025)
 * vManage 20.14 support
 * Enhancements to show-template references task
 ### Release 1.26 (May 2025)
