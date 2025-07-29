@@ -39,14 +39,17 @@ Through first hand experience during SD-WAN deployment projects and POCs, and in
 
 # Roadmap
 
-### Current Release 1.25 (March 2025)
-* vManage 20.14 support
-* Enhancements to show-template references task
-### Release 1.26 (May 2025)
+### Current Release 1.26 (July 2025)
 * vManage 20.15 support
-* Policy-object merge feature
-### Release 1.27 (July 2025)
-* vManage 20.16 support
+* Restoring and deletion of policy-object feature profile parcels
+### Release 1.27 (August 2025)
+* Device Tags support
+* User roles support
+* Support for SIG/SSE configurations
+### Release 1.28 (November 2025)
+* vManage 20.18 support
+
+### Release 
 
 # Getting Support
 
