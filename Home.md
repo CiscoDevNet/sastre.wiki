@@ -49,8 +49,6 @@ Through first hand experience during SD-WAN deployment projects and POCs, and in
 ### Release 1.28 (November 2025)
 * vManage 20.18 support
 
-### Release 
-
 # Getting Support
 
 Support questions can be sent to sastre-support@cisco.com.
