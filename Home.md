@@ -42,12 +42,14 @@ Through first hand experience during SD-WAN deployment projects and POCs, and in
 ### Current Release 1.26 (July 2025)
 * vManage 20.15 support
 * Restoring and deletion of policy-object feature profile parcels
-### Release 1.27 (August 2025)
+### Release 1.27 (January 2026)
 * Device Tags support
+* show realtime bfd summary command
+* Support for all Embedded-security profile parcels as of 20.15
+### Release 1.28 (May 2026)
+* vManage 20.18 support
 * User roles support
 * Support for SIG/SSE configurations
-### Release 1.28 (November 2025)
-* vManage 20.18 support
 
 # Getting Support
 
