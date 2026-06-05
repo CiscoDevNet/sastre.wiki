@@ -39,15 +39,20 @@ Through first hand experience during SD-WAN deployment projects and POCs, and in
 
 # Roadmap
 
-### Current Release 1.27 (February 2026)
-* Added support for API key based SD-WAN manager authentication.
-* Device Tags support
-* show realtime bfd summary command
-* Support for all Embedded-security profile parcels as of 20.15
+### Current Release 1.28 (June 2026)
+* Added support for device tag association/dissociation.
+* Added support for rules and rule/config-group association/dissociation.
+* UX2.0 new API endpoints:
+  - New SD-Routing service profile parcels: dhcp-server, vrf
+  - New SD-Routing transport profile parcels: global-vrf
+  - New SD-Routing system profile parcels: global, banner, ntp-sd-routing, logging-sd-routing, aaa-sd-routing
+  - New SD-Routing cli profile parcels: config
+  - Support for port-channel interfaces in transport profiles.
+* New show realtime control wan-interfaces command.
 
-### Release 1.28 (April 2026)
-* Backup/Restore/Delete of device to tag association 
-* Config-group association via tags
+### Release 1.29 (August 2026)
+* Backup/Restore/Delete of user roles
+* SDWAN Manager 20.18 support
 
 # Getting Support
 
